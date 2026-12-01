@@ -1,6 +1,6 @@
 # resident_orca
 
-<img width="1236" height="724" alt="orca (2)" src="https://github.com/user-attachments/assets/5e1d9341-81cc-467b-95e9-4c244a62eac5" /> 
+<img width="360" height="360" alt="orca (2)" src="https://github.com/user-attachments/assets/5e1d9341-81cc-467b-95e9-4c244a62eac5" /> 
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/resident_orca?style=for-the-badge&logo=github)](https://github.com/Iankulani/resident_orca/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/resident_orca?style=for-the-badge&logo=github)](https://github.com/Iankulani/resident_orca/network)
